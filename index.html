@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+
+        }
+
+        .main {
+            background: rgba(70, 32, 32, 0.2);
+            height: 500px;
+            width: 400px;
+            margin-top: 100px;
+            margin-left: -300px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            
+
+        }
+        form{
+            margin-top: 50px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>CALCULATOR</h1>
+    <div class="main">
+        <form action="">
+            number 1 <input type="number" id="a" placeholder="enter your number1">
+            <br>
+            <br>
+            number 2 <input type="number" id="b" placeholder="enter your number2">
+            <br>
+            <br>
+            <input type="submit" value="+" onclick=" return add()">
+            <input type="submit" value="-" onclick=" return sub()">
+            <input type="submit" value="*" onclick=" return multi()">
+            <input type="submit" value="/" onclick=" return div()">
+             <p>result :- <span id="result"></span></p>
+        </form>
+
+       
+    </div>
+
+
+    <script>
+function  add(){
+
+    var num1 = document.getElementById('a').value
+    var num2 = document.getElementById('b').value
+
+    var c = parseInt(num1) + parseInt(num2)
+
+    document.getElementById("result").innerHTML = c
+    return false
+
+}
+function  sub(){
+
+    var num1 = document.getElementById('a').value
+    var num2 = document.getElementById('b').value
+
+    var c = parseInt(num1) - parseInt(num2)
+
+    document.getElementById("result").innerHTML = c
+    return false
+
+}
+function  multi(){
+
+    var num1 = document.getElementById('a').value
+    var num2 = document.getElementById('b').value
+
+    var c = parseInt(num1) * parseInt(num2)
+
+    document.getElementById("result").innerHTML = c
+    return false
+
+}
+function  div(){
+
+    var num1 = document.getElementById('a').value
+    var num2 = document.getElementById('b').value
+
+    var c = parseInt(num1) / parseInt(num2)
+
+    document.getElementById("result").innerHTML = c
+    return false
+
+}
+
+    </script>
+</body>
+
+</html>
